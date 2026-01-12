@@ -11,7 +11,6 @@
 
 - 📫 How to reach me **ashmitkarmakar5@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/18-CC2bvnmMHVRk8bo9j_UlGizaVW2bl6/view](https://drive.google.com/file/d/18-CC2bvnmMHVRk8bo9j_UlGizaVW2bl6/view)
 
 - ⚡ Fun fact **I believe clean, efficient code is like a well-crafted machine — every part works in harmony for maximum impact.**
 
